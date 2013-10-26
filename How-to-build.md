@@ -4,7 +4,7 @@ Flacon uses _CMake_ as its build tool, and requires  following libraries:
 
 
 
-First, you need to get the source code, either [zip archive](https://github.com/SokoloffA/flacon/archive/master.zip) or by cloning the git [repository](https://github.com/SokoloffA/flacon) [see github help](http://help.github.com/).
+First, you need to get the source code, either [zip archive](https://github.com/flacon/flacon/archive/master.zip) or by cloning the git [repository](https://github.com/flacon/flacon) [see github help](http://help.github.com/).
 
 Now, suppose you have downloaded the `flacon-master.zip` archive, here are roughly what you should do next (character `$` below indicates the shell prompt with normal user privilege)
 
