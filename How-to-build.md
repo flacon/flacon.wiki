@@ -16,7 +16,7 @@ distributions:
 sudo apt-get install \
   build-essential \
   pkg-config \
-  cmake \
+  cmake3 \
   qtbase5-dev \
   qttools5-dev-tools \
   qttools5-dev \
