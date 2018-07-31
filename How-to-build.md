@@ -11,18 +11,6 @@ The names of packages depend on your distributions. Here are instructions for so
 distributions:
 
 
-### Ubuntu (Trusty)
-```
-sudo apt-get install \
-  build-essential \
-  pkg-config \
-  cmake3 \
-  qtbase5-dev \
-  qttools5-dev-tools \
-  qttools5-dev \
-  libuchardet-dev
-```
-
 
 ### Ubuntu (Xenial and later)
 ```
@@ -32,6 +20,18 @@ sudo apt-get install \
   cmake \
   qtbase5-dev \
   qttools5-dev-tools \
+  libuchardet-dev
+```
+
+### Ubuntu (Trusty)
+```
+sudo apt-get install \
+  build-essential \
+  pkg-config \
+  cmake3 \
+  qtbase5-dev \
+  qttools5-dev-tools \
+  qttools5-dev \
   libuchardet-dev
 ```
 
