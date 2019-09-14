@@ -1,4 +1,5 @@
 ## For users and packagers
+ * [[Frequently Asked Questions]]
  * [[How to build]]
 
 ## For translators
