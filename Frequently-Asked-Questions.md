@@ -1,4 +1,4 @@
-## Q. The Flacon splits one big audio file into tracks, why not add a function for converting already split albums?
+## The Flacon splits one big audio file into tracks, why not add a function for converting already split albums?
 
 I don't like the idea of universal programs. Universal programs make all their functions less convenient than specialized programs. But I am ready to think about creating a separate program for it. 
 
