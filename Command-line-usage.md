@@ -4,8 +4,14 @@ flacon(1)                                                                       
 flacon - Extracts audio tracks from an audio CD image to separate tracks.
 
 ## SYNOPSIS
+If you installed the program via [flatpack](https://flathub.org/apps/details/com.github.Flacon)
 ```
-       flacon [options] [file]
+    flatpak run com.github.Flacon  [options] [file]
+```
+
+If you use standard packages for your [linux distribution](https://flacon.github.io/download/), or built the program from source
+```
+    flacon [options] [file]
 ```
 
 ## DESCRIPTION
