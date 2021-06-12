@@ -44,7 +44,7 @@ Logic of the program so:
 
 ---
 
-### Hi, do you have plans to release a Windows version?
+### Do you have plans to release a Windows version?
 
 I don't use Windows in my life. So I have no plans to release the program for Windows. 
 
