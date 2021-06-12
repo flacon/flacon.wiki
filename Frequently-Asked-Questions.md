@@ -1,6 +1,13 @@
 ### The Flacon splits one big audio file into tracks, why not add a function for converting already split albums?
 
-I don't like the idea of universal programs. Universal programs make all their functions less convenient than specialized programs. But I am ready to think about creating a separate program for it. 
+This functionality was added in version 7.0.0. So now you can work with already split albums. At the same time, Flacon is not just an audio converter, but a splitter, and you still need a CUE file. But if you used the "Create per track CUE sheet" option, then working with a splitted album is no different from the first one.
+
+---
+
+### I don't need to split the audio, I just want to change the audio format and tags in the existing audio file.
+Flacon is not just an audio converter, but a splitter, and you need a CUE file. If you need to change the audio format or meta-information of an individual audio file and you do not have a CUE-file, then you should use another audio converter program.
+
+I am sometimes asked to add audio converter functionality to the program. I don't like the idea of universal programs. Universal programs make all their functions less convenient than specialized programs. But I am ready to think about creating a separate program for it. 
 
 But I don't want to write _yet another converter_, the new program must have a _killer feature_. Tell me what you are not satisfied with the existing converters, what features you lack, and this may will be the reason for writing a new program.
 
@@ -22,25 +29,14 @@ Logic of the program so:
 ---
 ### In some cases users have multiple targets, for example, laptop, phone, and so on, and need to use different options for each case, especially with respect to encoding type and rate.
 
-Now the program does not support profiles. If you need it, vote for this in the [issue](https://github.com/flacon/flacon/issues/105).
+1. Open the settings dialog from the main menu, and create a new profile by clicking the "+" button.  
+![New profile button](https://user-images.githubusercontent.com/854935/121775935-0043b380-cb93-11eb-9c74-3586ffa24eb8.png)
 
-But the program can use different configuration files (defined by the command line option). So if you use Linux, you can get it right now using a few shortcuts. In this example we create a profile for the **phone**. 
+2. Specify the profile name and the format for the output audio files.  
+![New profile dialog](https://user-images.githubusercontent.com/854935/121776255-83b1d480-cb94-11eb-8f2e-e452cd2f3214.png)
 
-1. Create _~/.local/share/applications/_ directory, if it does not exists. 
-   ```mkdir ~/.local/share/applications/```
+3. Set a separate directory for the output files.  
+![Снимок экрана 2021-06-12 в 15 42 06](https://user-images.githubusercontent.com/854935/121776371-1fdbdb80-cb95-11eb-8dd5-b1f364c3ed42.png)
 
-2. Copy the Flacon .desktop file to the new directory. 
-   ```cp /usr/share/applications/flacon.desktop ~/.local/share/applications/flacon-phone.desktop```
-
-3. Edit the new .desktop file. Change the following fields:
-    * **Exec**, add --config parameter, so the line should look like (replace the /home/sokoloff/ with your home directory):
-     ```Exec=flacon --config /home/sokoloff/.config/flacon/phone.conf %U```
-    * **Name**, add profile name as suffix. ```Name=Flacon (phone)```
-    * If you wish, add suffix to the **GenericName**. ```GenericName=Audio File Encoder (phone)```
-    * If you wish, change **localized Name** and **localized GenericName**.  ```Name[ru]=Flacon (phone)``` ```GenericName[ru]=Конвертер аудио файлов (phone)```
-
-Now you will have 2 shortcut sin the application menu. 
-
-[[images/faq_app_menu.png]]
-
-The program launched through the second shortcut will use your own settings file ```~/.config/phone.conf```.
+4. When you want to encode audio for this device, just select a new profile and the files will be saved in a separate directory.  
+![Снимок экрана 2021-06-12 в 15 48 58](https://user-images.githubusercontent.com/854935/121776487-d213a300-cb95-11eb-93fe-2c875d252f64.png)
