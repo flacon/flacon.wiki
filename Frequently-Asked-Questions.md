@@ -40,3 +40,13 @@ Logic of the program so:
 
 4. When you want to encode audio for this device, just select a new profile and the files will be saved in a separate directory.  
 ![Снимок экрана 2021-06-12 в 15 48 58](https://user-images.githubusercontent.com/854935/121776487-d213a300-cb95-11eb-93fe-2c875d252f64.png)
+
+
+---
+
+### Hi, do you have plans to release a Windows version?
+
+I don't use Windows in my life. So I have no plans to release the program for Windows. 
+
+The Flacon was ported to Haiku and OS/2 without any problems. Therefore, I think the program may be successfully built and run under Windows. If you are ready to build and maintain a port for Windows, contact me by [email](sokoloff.a@gmail.com) or create an [issue](https://github.com/flacon/flacon/issues).
+
