@@ -1,3 +1,56 @@
+### How to split a single file into separate tracks
+
+Make sure you have the following ready before starting:
+* A lossless image file (FLAC, Wave, APE, WavePack, etc…)
+* The corresponding .cue file
+
+Run the Flacon and then customize it to your preferences:
+1. Set the **Directory** where the output files will be saved. In this directory, subdirectories will be created according to the **Pattern**, see the next item.
+2. Set the **Pattern** for album directories and track file names.  
+I recommend `%a/{%y - }%A/%n - %t`, and the tracks will be laid into the following structure:
+
+    * The Beatles
+        * 1965 - Help
+            * 01 - Help.flac
+            * 02 - The Night Before.flac
+            * ...
+
+3. Set the preferred **Format** for the output files.
+![Customize the Flacon](https://user-images.githubusercontent.com/854935/128082253-bbb70be7-43e4-4e7c-8996-e1823fe3f7ea.png)
+
+
+Now click the **Add disc** button and select your cue or audio file in the dialog. 
+Below shows the program ready to convert. If the **Convert** button is inactive, see the following question in this FAQ.
+![Ready to convert](https://user-images.githubusercontent.com/854935/128085719-4bebafb1-38f3-4563-8f3a-cc305b3a49ea.png)
+By clicking on the cover image, you can choose another cover.
+
+It remains only to click the **Convert** button. Please sit back and relax while Flacon converts your audio.
+
+---
+
+### I add the file but **Convert** button is not active
+The most common reason is that the program could not automatically select audio file for CUE and vice versa. To convert, you need 2 input files, an audio file containing an album and a CUE containing meta information (the mandatory is the length of the tracks). Most often, these files have similar names, and the program successfully selects a pair. But sometimes it's not.
+
+Below shows the program when one of the files is not found. Note the red icon and the empty line in the Audio or Tracks field.
+
+If you selected CUE, and the program did not find the audio file, then the window looks like this. 
+![No CUE](https://user-images.githubusercontent.com/854935/128090684-3ceef779-ad25-4faa-99fb-dc2a91e8d190.png)
+
+Pay attention to the red icon and the empty Audio line and question marks in the length of the last track. You will have to help the program by specifying the correct audio file by clicking on the button with a colon.
+
+If you selected Audio, and the program did not find the CUE, then the window looks like this. 
+
+![No Audio](https://user-images.githubusercontent.com/854935/128090108-557209e4-079a-427d-b3c6-ff9b751a042e.png)
+
+Pay attention to the red icon and the empty Tracks line. Just click on the triangle and select " Select another CUE file..."
+![No Audio fix](https://user-images.githubusercontent.com/854935/128090118-f5a3a24f-a43e-41a0-bdc8-e8f73610b71b.png)
+
+  
+  
+Linux users should make sure that all the necessary codecs are installed. You can see the list of programs in the preferences dialog (main menu > Preferences > Programs).
+
+---
+
 ### The Flacon splits one big audio file into tracks, why not add a function for converting already split albums?
 
 This functionality was added in version 7.0.0. So now you can work with already split albums. At the same time, Flacon is not just an audio converter, but a splitter, and you still need a CUE file. But if you used the "Create per track CUE sheet" option, then working with a splitted album is no different from the first one.
