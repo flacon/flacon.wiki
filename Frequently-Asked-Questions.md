@@ -36,16 +36,17 @@ Below shows the program when one of the files is not found. Note the red icon an
 If you selected CUE, and the program did not find the audio file, then the window looks like this. 
 ![No CUE](https://user-images.githubusercontent.com/854935/128090684-3ceef779-ad25-4faa-99fb-dc2a91e8d190.png)
 
-Pay attention to the red icon and the empty Audio line and question marks in the length of the last track. You will have to help the program by specifying the correct audio file by clicking on the button with a colon.
+Pay attention the empty Audio line and question marks in the length of the last track. You will have to help the program by specifying the correct audio file by clicking on the button with a colon.
 
 If you selected Audio, and the program did not find the CUE, then the window looks like this. 
 
 ![No Audio](https://user-images.githubusercontent.com/854935/128090108-557209e4-079a-427d-b3c6-ff9b751a042e.png)
 
-Pay attention to the red icon and the empty Tracks line. Just click on the triangle and select " Select another CUE file..."
+Pay attention to the the empty Tracks line. Just click on the triangle and select " Select another CUE file..."
 ![No Audio fix](https://user-images.githubusercontent.com/854935/128090118-f5a3a24f-a43e-41a0-bdc8-e8f73610b71b.png)
 
-  
+Also pay attention to the red error icon. If you hover the mouse over it, you will see a list of errors why the program cannot convert the file, something like.
+![Error message](https://user-images.githubusercontent.com/854935/128418122-5ed1a1ce-92ff-4191-8f34-9bea9dfef423.png)  
   
 Linux users should make sure that all the necessary codecs are installed. You can see the list of programs in the preferences dialog (main menu > Preferences > Programs).
 
