@@ -46,8 +46,23 @@ Pay attention to the the empty Tracks line. Just click on the triangle and selec
 ![No Audio fix](https://user-images.githubusercontent.com/854935/128090118-f5a3a24f-a43e-41a0-bdc8-e8f73610b71b.png)
 
 Also pay attention to the red error icon. If you hover the mouse over it, you will see a list of errors why the program cannot convert the file, something like.
+
 ![Error message](https://user-images.githubusercontent.com/854935/128418122-5ed1a1ce-92ff-4191-8f34-9bea9dfef423.png)  
   
+
+If nothing helps, run the program from the console in debug mode.
+
+**Linux users** Open the terminal program (konsole, GNOME Terminal, etc) and type:
+```
+flacon --debug
+```
+
+**MacOS users** Run the Terminal application and type:
+```
+/Applications/Flacon.app/Contents/MacOS/Flacon --debug
+```
+
+
 Linux users should make sure that all the necessary codecs are installed. You can see the list of programs in the preferences dialog (main menu > Preferences > Programs).
 
 ---
