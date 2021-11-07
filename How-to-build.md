@@ -6,6 +6,7 @@ Prerequisites
 Flacon uses _CMake_ as its build tool, and requires following libraries:
 * Qt5
 * libuchardet
+* taglib
 
 The names of packages depend on your distributions. Here are instructions for some of the popular
 distributions:
@@ -20,7 +21,8 @@ sudo apt-get install \
   cmake \
   qtbase5-dev \
   qttools5-dev-tools \
-  libuchardet-dev
+  libuchardet-dev \
+  libtag1-dev
 ```
 
 ### Ubuntu (Trusty)
@@ -32,7 +34,8 @@ sudo apt-get install \
   qtbase5-dev \
   qttools5-dev-tools \
   qttools5-dev \
-  libuchardet-dev
+  libuchardet-dev \
+  libtag1-dev
 ```
 
 
@@ -44,7 +47,8 @@ sudo dnf install \
   qt5-qtbase-devel \
   qt5-qttools-devel \
   qt5-linguist \
-  uchardet-devel
+  uchardet-devel \
+  taglib-devel
 ```
 
 
