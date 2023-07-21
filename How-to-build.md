@@ -13,29 +13,18 @@ distributions:
 
 
 
-### Ubuntu (Xenial and later)
+### Ubuntu
 ```
 sudo apt-get install \
   build-essential \
   pkg-config \
   cmake \
   qtbase5-dev \
-  qttools5-dev-tools \
-  libuchardet-dev \
-  libtag1-dev
-```
-
-### Ubuntu (Trusty)
-```
-sudo apt-get install \
-  build-essential \
-  pkg-config \
-  cmake3 \
-  qtbase5-dev \
-  qttools5-dev-tools \
   qttools5-dev \
+  qttools5-dev-tools \
   libuchardet-dev \
-  libtag1-dev
+  libtag1-dev \
+  zlib1g-dev
 ```
 
 
