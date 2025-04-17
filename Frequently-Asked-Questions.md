@@ -67,6 +67,21 @@ Linux users should make sure that all the necessary codecs are installed. You ca
 
 ---
 
+### When I add a CUE file, the program does not find the audio file, although it is present. And vice versa CUE is not found when selecting an audio file.
+
+It looks like you are using **Flatpak** version of the program and the files are located outside your home directory. The reasons for this are described below.
+ 
+Right now you can do the following:
+* Use the [AppImage](https://github.com/flacon/flacon/releases/latest/) version of the program.
+* Manually select both CUE and audio files for the album in the program.
+* Give the program access to all files. 
+   * In the console, run the command `flatpak override --user --filesystem=/path/to/mountpoint com.github.Flacon`.
+   * You might also find [flatseal](https://flathub.org/apps/com.github.tchx84.Flatseal), a GUI application for managing flatpak permissions useful.
+
+Flatpack uses so-called [Portals](https://docs.flatpak.org/en/latest/sandbox-permissions.html). When you select a file in the file opening dialog, the program gets access to this file, because the user explicitly specified it. This approach works for programs such as a text editor, but not for Flacon. When you chose CUE, my program searches for audio files in the same directory. Additionally, it scans the directory and subdirectories for cover images. By default, Flatpack blocks such a search, i.e. you explicitly requested a CUE file, and the program has access to it, but does not have access to other files in this directory. To mitigate this, we requested the rights to the entire home directory.
+
+---
+
 ### The Flacon splits one big audio file into tracks, why not add a function for converting already split albums?
 
 This functionality was added in version 7.0.0. So now you can work with already split albums. At the same time, Flacon is not just an audio converter, but a splitter, and you still need a CUE file. But if you used the "Create per track CUE sheet" option, then working with a splitted album is no different from the first one.
